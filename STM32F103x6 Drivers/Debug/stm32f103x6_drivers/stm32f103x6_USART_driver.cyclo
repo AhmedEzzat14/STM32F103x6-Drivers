@@ -1,0 +1,9 @@
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:34:6:USART1_IRQHandler	1
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:38:6:USART2_IRQHandler	1
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:42:6:USART3_IRQHandler	1
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:64:6:MCAL_UART_Init	8
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:136:6:MCAL_UART_DeInit	4
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:151:6:MCAL_UART_SetPins	10
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:249:6:MCAL_UART_SendData	4
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:270:6:MCAL_UART_ReceiveData	4
+../stm32f103x6_drivers/stm32f103x6_USART_driver.c:295:6:MCAL_UART_WAIT_TC	2

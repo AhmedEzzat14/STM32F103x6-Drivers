@@ -1,0 +1,6 @@
+../stm32f103x6_drivers/ECU/LCD/LCD_driver.c:19:13:my_dealy	24	static
+../stm32f103x6_drivers/ECU/LCD/LCD_driver.c:25:13:LCD_SEND_4Bits	24	static
+../stm32f103x6_drivers/ECU/LCD/LCD_driver.c:32:13:LCD_4Bits_SEND_EN_Signal	16	static
+../stm32f103x6_drivers/ECU/LCD/LCD_driver.c:43:6:HAL_LCD_4Bit_Init	24	static
+../stm32f103x6_drivers/ECU/LCD/LCD_driver.c:67:6:HAL_LCD_4Bit_Write_Command	24	static
+../stm32f103x6_drivers/ECU/LCD/LCD_driver.c:75:6:HAL_LCD_4Bit_Write_Char	24	static

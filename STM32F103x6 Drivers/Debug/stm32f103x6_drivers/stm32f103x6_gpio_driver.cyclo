@@ -1,0 +1,9 @@
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:18:9:Get_CRLH_Position	28
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:48:6:MCAL_GPIO_Init	17
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:104:6:MCAL_GPIO_Denit	6
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:133:9:MCAL_GPIO_ReadPin	2
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:153:10:MCAL_GPIO_ReadPort	1
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:168:6:MCAL_GPIO_WritePin	2
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:193:6:MCAL_GPIO_WritePort	1
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:205:6:MCAL_GPIO_TogglePin	1
+../stm32f103x6_drivers/stm32f103x6_gpio_driver.c:217:9:MCAL_GPIO_LockPin	2
